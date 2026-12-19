@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MazeMaster
 
 MazeMaster is an interactive pathfinding visualization lab for comparing Breadth-First Search (BFS) and Depth-First Search (DFS). Build a maze, choose an algorithm, and watch the search and shortest path animations in real time.
@@ -84,4 +83,4 @@ BFS guarantees the shortest path in an unweighted maze. DFS may find a valid rou
 =======
 # MasterMaze
 Interactive Maze Solver and Pathfinding Visualizer using BFS and DFS algorithms.
->>>>>>> bd6040dc01cba19aa6d30e30a57870c1503b215f
+
